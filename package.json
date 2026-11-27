@@ -1,0 +1,21 @@
+{
+  "name": "yousef-sticker-bot",
+  "version": "2.0.0",
+  "description": "بوت واتساب لعمل الاستيكرات (بصوت وبدون) - Powered By Youssef",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/bot.test.js",
+    "check": "node scripts/check-env.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.0.0-rc14",
+    "pino": "^10.4.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
