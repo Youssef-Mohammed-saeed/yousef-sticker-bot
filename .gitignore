@@ -1,0 +1,26 @@
+# ===== أسرار وجلسات: ممنوع ترفعها أبدًا =====
+.env
+.env.*
+!.env.example
+data/
+session/
+baileys_auth_info/
+auth_info*/
+creds.json
+*.tar.gz
+qr.txt
+
+# ===== مؤقتات وسجلات =====
+temp/
+tmp/
+logs/
+*.log
+*.pid
+
+# ===== أخرى =====
+node_modules/
+bin/
+*.mp4
+*.webp
+*.zip
+.DS_Store
